@@ -88,7 +88,7 @@ export function App() {
   const triggerRefresh = () => setRefreshTick((n) => n + 1);
 
   return (
-    <div className="min-h-screen flex flex-col lg:flex-row bg-obsidian-bg text-obsidian-text">
+    <div className="min-h-screen flex flex-col lg:flex-row text-obsidian-text">
       <Sidebar
         route={route}
         onNavigate={navigate}

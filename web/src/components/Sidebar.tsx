@@ -91,10 +91,10 @@ export function Sidebar({
 
   const brandMark = (
     <div className="flex items-center gap-2.5 min-w-0">
-      <div className="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center shrink-0">
+      <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-500 to-indigo-600 shadow-lg shadow-violet-500/25 ring-1 ring-white/15 flex items-center justify-center shrink-0">
         <svg
           viewBox="0 0 24 24"
-          className="w-4 h-4 text-emerald-600 dark:text-emerald-400"
+          className="w-4 h-4 text-white"
           fill="none"
           stroke="currentColor"
           strokeWidth="2.2"
@@ -103,14 +103,20 @@ export function Sidebar({
         </svg>
       </div>
       <div className="min-w-0">
-        <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
-          AI Commerce
+        <div className="text-[10px] font-bold uppercase tracking-[0.16em] text-violet-600 dark:text-violet-400">
+          AI COMMERCE
         </div>
         <div className="text-sm font-semibold text-obsidian-text leading-tight truncate">
           Open LTV Analytics
         </div>
       </div>
     </div>
+  );
+
+  const openSourceBadge = (
+    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[9px] font-semibold uppercase tracking-wider bg-violet-500/15 text-violet-700 dark:text-violet-300 ring-1 ring-violet-500/25 shrink-0">
+      $0/MO OPEN SOURCE
+    </span>
   );
 
   const themeButton = (
@@ -136,10 +142,10 @@ export function Sidebar({
             type="button"
             onClick={() => handleNav(item.path)}
             aria-current={active ? 'page' : undefined}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${
               active
-                ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/35'
-                : 'text-obsidian-muted hover:text-obsidian-text hover:bg-obsidian-elevated border border-transparent'
+                ? 'bg-gradient-to-r from-violet-500/20 to-indigo-500/10 text-violet-700 dark:text-violet-300 ring-1 ring-violet-500/30'
+                : 'text-obsidian-muted hover:text-obsidian-text hover:bg-obsidian-elevated/80'
             }`}
           >
             <Icon className="w-4 h-4 shrink-0" />
@@ -159,10 +165,10 @@ export function Sidebar({
         href="https://ai-commerce-community.up.railway.app"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-obsidian-elevated border border-obsidian-border hover:border-emerald-500/50 text-xs font-medium text-obsidian-text transition-colors"
+        className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-obsidian-elevated border border-obsidian-border hover:border-violet-500/45 text-xs font-medium text-obsidian-text transition-colors"
       >
         <span className="truncate">Built for the AI Commerce Community</span>
-        <ExternalLink className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+        <ExternalLink className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400 shrink-0" />
       </a>
     </div>
   );
@@ -210,11 +216,12 @@ export function Sidebar({
                     <X className="w-4 h-4" />
                   </button>
                 </div>
-                <div className="mt-3 flex items-center justify-between gap-2">
-                  <span className="text-xs text-obsidian-muted truncate" title={brandName}>
-                    {brandName}
-                  </span>
+                <div className="mt-2.5 flex items-center gap-1.5 flex-wrap">
+                  {openSourceBadge}
                   {badge}
+                </div>
+                <div className="mt-2 text-xs text-obsidian-muted truncate" title={brandName}>
+                  {brandName}
                 </div>
               </div>
               {navList}
@@ -225,18 +232,19 @@ export function Sidebar({
       )}
 
       {/* Desktop Persistent Sidebar (>= lg) */}
-      <aside className="hidden lg:flex w-64 shrink-0 border-r border-obsidian-border bg-obsidian-surface flex-col justify-between min-h-screen sticky top-0 h-screen overflow-y-auto">
+      <aside className="hidden lg:flex w-64 shrink-0 border-r border-obsidian-border bg-obsidian-surface/95 backdrop-blur-xl flex-col justify-between min-h-screen sticky top-0 h-screen overflow-y-auto">
         <div>
           <div className="px-5 pt-5 pb-4 border-b border-obsidian-border">
             <div className="flex items-center justify-between gap-2">
               {brandMark}
               {themeButton}
             </div>
-            <div className="mt-3 flex items-center justify-between gap-2">
-              <span className="text-xs text-obsidian-muted truncate" title={brandName}>
-                {brandName}
-              </span>
+            <div className="mt-3 flex items-center gap-1.5 flex-wrap">
+              {openSourceBadge}
               {badge}
+            </div>
+            <div className="mt-2 text-xs text-obsidian-muted truncate" title={brandName}>
+              {brandName}
             </div>
           </div>
           {navList}

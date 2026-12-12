@@ -21,6 +21,8 @@ Stop paying hundreds of dollars a month to paid SaaS analytics tools just to ins
 
 ## Option 1 · 1-Prompt Setup (Claude Code / Antigravity / Cursor) — Fastest
 
+> **Built-in AI Agent Support:** This repo ships with [`SKILL.md`](SKILL.md) and [`CLAUDE.md`](CLAUDE.md) so Claude Code, Antigravity, and Cursor automatically know how to boot the server, connect your Shopify/ad keys, ingest CSVs, and run cohort/payback/P&L workflows via the local REST API.
+
 Paste this single sentence into Claude Code, Antigravity, or Cursor:
 
 > *"Clone `https://github.com/utopis/open-ltv-analytics`, run `./start.sh`, and give me the local URL so I can open Open LTV Analytics and inspect the cohort heatmap, CAC payback curves, and P&L."*
@@ -134,6 +136,20 @@ Owning your unit economics and LTV math should be free. Inside the **[AI Commerc
 👉 **[Join the AI Commerce Community →](https://ai-commerce-community.up.railway.app)**
 
 ---
+
+---
+
+## Unlock All 13+ Free E-Commerce Repos & Private AI Agent Skills
+
+This tool is just **1 of 13+ open-source e-commerce SaaS replacements** built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** — covering Creative Analytics, 1st-Party Attribution, Store & Meta Ad Spy, GEO/SEO AI Search, AI Ad Ripper, Creator CRM, Landing Page Builder, MMM Budget Planner, Server-Side Tracking, AI Helpdesk, LTV Cohorts, AI Shopping Agent, and SMS Commerce.
+
+Inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** you get:
+- **Every free & member-only e-commerce repo** in one place (with `SKILL.md` agent setups for Claude Code, Antigravity & Cursor)
+- **Private agentic ad-creation, AI B-roll, and one-shot creative workflows**
+- **50%+ off frontier AI models** and 40+ 8- and 9-figure operators sharing what is working right now
+
+👉 **[Join the AI Commerce Community for all our other repos →](https://ai-commerce-community.up.railway.app)**
+
 
 ## License & Attribution
 

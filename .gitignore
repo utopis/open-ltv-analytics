@@ -19,6 +19,8 @@ web/tsconfig.tsbuildinfo
 data/*.duckdb
 data/*.duckdb*
 data/uploads/
+*.db
+*.sqlite*
 
 # Secrets & environment
 .env

@@ -6,7 +6,7 @@ cd "$ROOT_DIR"
 
 echo "Starting Open LTV Analytics..."
 
-if [ ! -f .env ]; then
+if [ ! -f .env ] && [ -f .env.example ]; then
   echo "First-time setup detected — creating .env from .env.example..."
   cp .env.example .env
 fi

@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+web/node_modules/
+web/dist/
+npm-debug.log*
+web/tsconfig.tsbuildinfo
+
+# Local DuckDB & data files
+data/*.duckdb
+data/*.duckdb*
+data/uploads/
+
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# Logs & runtime
+logs/
+*.log
+*.pid
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
